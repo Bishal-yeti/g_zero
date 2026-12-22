@@ -30,11 +30,12 @@ wsl --install -d Ubuntu-22.04
 
 ## 3. Download AutoDRIVE Unity Source & Custom `.fbx` Maps (Windows)
 
-1. **AutoDRIVE Simulator Unity Project** (clone or extract to `E:\AutoDRIVE`):
+1. **AutoDRIVE Simulator Unity Project** — **important:** the Unity project lives on the `AutoDRIVE-Simulator` branch (the default `AutoDRIVE` branch only contains README/images):
    ```powershell
-   git clone https://github.com/Tinker-Twins/AutoDRIVE.git E:\AutoDRIVE
+   # Using WSL git (no Windows Git install needed):
+   wsl git clone -b AutoDRIVE-Simulator https://github.com/Tinker-Twins/AutoDRIVE.git /mnt/e/AutoDRIVE
    ```
-   *(Or extract the official AutoDRIVE Simulator Unity source package provided by your course into `E:\AutoDRIVE`.)*
+   *(If you already cloned the default branch into `E:\AutoDRIVE`, just switch branches with `wsl git -C /mnt/e/AutoDRIVE checkout AutoDRIVE-Simulator`.)*
 2. **Official F1TENTH Custom Maps (`.fbx`):**
    ```powershell
    git clone https://github.com/shirleyesquibel53/autodrive-custom-maps.git E:\autodrive-custom-maps
