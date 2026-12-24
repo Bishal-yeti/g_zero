@@ -87,7 +87,9 @@ ros2 --help
 The bridge connects Windows AutoDRIVE Simulator (Socket.IO on TCP port `4567`) to ROS 2 topics in WSL2:
 ```bash
 mkdir -p ~/autodrive_ws/src && cd ~/autodrive_ws/src
-git clone https://github.com/AutoDRIVE-Ecosystem/AutoDRIVE-F1TENTH-ROS2.git
+git clone -b AutoDRIVE-Devkit --depth 1 https://github.com/Tinker-Twins/AutoDRIVE.git AutoDRIVE-Devkit
+mv "AutoDRIVE-Devkit/ADSS Toolkit/autodrive_ros2/autodrive_f1tenth" ./autodrive_f1tenth
+rm -rf AutoDRIVE-Devkit
 cd ~/autodrive_ws
 
 # Create an isolated Python virtualenv for Socket.IO / gevent dependencies
