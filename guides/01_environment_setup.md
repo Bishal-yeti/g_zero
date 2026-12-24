@@ -95,7 +95,7 @@ cd ~/autodrive_ws
 # Create an isolated Python virtualenv for Socket.IO / gevent dependencies
 python3 -m venv venv
 source venv/bin/activate
-pip install python-socketio eventlet gevent gevent-websocket flask attrdict3 pillow
+pip install "python-socketio==4.6.1" "python-engineio==3.13.2" "Flask==2.2.5" "Werkzeug==2.2.3" eventlet gevent gevent-websocket attrdict3 pillow
 deactivate
 
 # Build the ROS 2 bridge workspace
