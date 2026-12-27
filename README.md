@@ -15,6 +15,7 @@ Follow the numbered guides in exact order:
 | **3** | [03 — Mapping, Global Path Planning & Smoothing](guides/03_mapping_and_waypoints.md) | Generate a 2D occupancy grid (`.pgm`/`.yaml`) via direct IPS-aligned `.fbx` rasterization or live `slam_toolbox`, plan a centered full-loop path with Dijkstra, and smooth it with a collision-verified periodic cubic B-spline. |
 | **4** | [04 — Controller, Speed Tuning, 10-Lap Run & Rosbags](guides/04_controller_and_execution.md) | Configure the zero-lag controller (full math & parameter reference), adjust vehicle speed, run 10 collision-free laps with live telemetry, and record & replay ROS 2 bags in RViz2. |
 | **5** | [05 — Troubleshooting & Publishing to GitHub](guides/05_troubleshooting_and_github.md) | Proven fixes for every common issue (D3D11 crash, `MonoBleedingEdge`, `steering_sign`, `depth=1` QoS lag, `map_server` lifecycle wait) plus Git LFS & GitHub Release packaging. |
+| **6** | [06 — Editing & Tuning the PID Controller](guides/06_pid_controller_editing_and_tuning.md) | Complete hands-on procedure for adapting & tuning the PID / Pure Pursuit controller on any new track: pre-flight checks, bridge freeze patches, every parameter explained, and a symptom-to-fix cheatsheet. |
 
 ---
 
@@ -28,7 +29,8 @@ g_zero/
 │   ├── 02_unity_new_map_setup.md             # Spawning, editing & building any new .fbx map
 │   ├── 03_mapping_and_waypoints.md           # SLAM / IPS map, Dijkstra & periodic B-spline
 │   ├── 04_controller_and_execution.md        # Controller math, speed tuning, 10-lap run & rosbags
-│   └── 05_troubleshooting_and_github.md      # All known pitfalls solved + GitHub Release guide
+│   ├── 05_troubleshooting_and_github.md      # All known pitfalls solved + GitHub Release guide
+│   └── 06_pid_controller_editing_and_tuning.md # Deep-dive PID editing, bridge patches & tuning cheatsheet
 └── templates/
     ├── autodrive_pid_controller.py           # Zero-lag Pure Pursuit + PID + LiDAR Wall-Guard controller
     ├── live_telemetry_gui.py                 # Standalone Tkinter live telemetry & lap-time GUI

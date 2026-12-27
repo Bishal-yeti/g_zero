@@ -126,4 +126,4 @@ ros2 bag play rosbags/custom_track_10laps --rate 2.0 --read-ahead-queue-size 500
 
 ---
 
-Next: **[Guide 05 — Troubleshooting & Publishing to GitHub](05_troubleshooting_and_github.md)**
+Next: **[Guide 05 — Troubleshooting & Publishing to GitHub](05_troubleshooting_and_github.md)** · **[Guide 06 — Editing & Tuning the PID Controller](06_pid_controller_editing_and_tuning.md)**
